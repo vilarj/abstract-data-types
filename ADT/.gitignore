@@ -1,0 +1,44 @@
+﻿# Rider / IntelliJ IDEA
+.idea/
+*.sln.iml
+*.iws
+*.ipr
+
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.ntvs*
+*.njsproj
+*.log
+*.vs/
+
+# Rider caches
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries/
+.idea/**/shelf/
+.idea/**/gradle.xml
+.idea/**/libraries/
+.idea/**/jsLibraryMappings.xml
+
+# Rider local history
+.idea/**/localHistory/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+*.snupkg
+
+# Visual Studio
+.vs/
